@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/shaivaH/vraja-vallabha-dvivedI/vimalaprabhA/3.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit+Tibetan+Hindi proofread and critical apparatus.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit+Tibetan+Hindi proofread and critical apparatus.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 दुर्लभ चोदन्यासा-१३
 श्रीमन्जुश्रीयशोविरचितस्य परमादिबुद्धोद्धतस्य श्रोलघु कालचकतन्त्र राजस्य कल्किना श्रीमन्डरीकेण विरचिता टोका

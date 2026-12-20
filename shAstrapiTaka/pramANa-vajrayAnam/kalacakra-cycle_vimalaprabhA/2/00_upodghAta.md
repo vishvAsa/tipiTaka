@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/shaivaH/vraja-vallabha-dvivedI/vimalaprabhA/2.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit+Tibetan+Hindi proofread and critical apparatus.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit+Tibetan+Hindi proofread and critical apparatus.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 दुर्लभ बौद्ध पन्यमाला-१२
 श्रीमज्जुश्रीयशोविरचितस्य परमादिबुद्धोद्धृतस्थ श्रीलघ कालचक्रतन्त्रराजस्य

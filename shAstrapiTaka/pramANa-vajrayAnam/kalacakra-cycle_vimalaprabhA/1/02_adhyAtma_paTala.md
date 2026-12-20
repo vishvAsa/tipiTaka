@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/shaivaH/vraja-vallabha-dvivedI/vimalaprabhA/1.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit+Tibetan+Hindi proofread and critical apparatus.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit+Tibetan+Hindi proofread and critical apparatus.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 (१) कायवाक्चित्तोत्पत्ति-चतुरायंसत्यनिर्णय-महोद्देशः
 नमः' शाक्यमुनये ।
